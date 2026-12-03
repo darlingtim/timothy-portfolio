@@ -1,76 +1,72 @@
 {
   "profile": {
     "aboutContent": {
-      "calloutText": "Prior to my being deployed as a lead hardware programming instructor at the Buildathon Holiday Camp in Anambra state, Nigeria  by the Federal Ministry Of Youth and Sports Development, I mastered Raspberry Pi Pico and MicroPython physical computing within just three days. This portrays my agility and ability to seamlessly adapt to unfamiliar tech stacks, legacy codebases, and emerging engineering tools.",
-      "calloutTitle": "The Rapid Learning Differentiator",
-      "connectCardButtonText": "Get in Touch",
-      "connectCardText": "Interested in collaborating, hiring for an internship or engineering role, or scheduling a technical talk?",
-      "connectCardTitle": "Let's Connect",
       "eyebrow": "Biography & Philosophy",
       "heading": "About Timothy Ododo",
-      "progressionEyebrow": "Career Evolution",
-      "progressionSteps": [
-        {
-          "desc": "Rapidly assimilating new architectures, hardware interfaces, and backend paradigms.",
-          "title": "Technology Learner"
-        },
-        {
-          "desc": "Demystifying complex logic for 200+ students across hardware and software computing.",
-          "title": "Technology Educator"
-        },
-        {
-          "desc": "Mobilising grass-roots digital adoption with SID (Anambra State Govt ICT arm).",
-          "title": "Technology Advocate"
-        },
-        {
-          "desc": "Coordinating 3MTT Cohort 2 and fostering cross-peer accountability.",
-          "title": "Community Leader"
-        },
-        {
-          "desc": "Google-certified hardware, networking, and systems administration troubleshooter.",
-          "title": "IT Support Specialist"
-        },
-        {
-          "desc": "Engineering resilient Go backends, distributed systems, and automated CI/CD pipelines.",
-          "title": "Software Engineer & DevOps"
-        }
-      ],
-      "progressionTitle": "Multidisciplinary Growth Matrix",
+      "subheading": "Tech Mentor • Software Developer • AI Native Engineer • IT Support Professional • Innovator • SDG's Advocate",
+      "storyParagraph1": "I am a seasoned Mentor, Advocate, and Tech Professional that is committed and passionate about empowering people through technology, digital skills development, and innovation.\n\nMy experience spans technology mentorship, advocacy, software development(backend), AI-native engineering, IT support, and community leadership. \nI have championed technology education and advocacy across 30+ youth organizations and 15+ schools, reaching over 10,000 students respectively.",
+      "storyParagraph2": "What sets my approach apart is the ability to learn technology rapidly, solve difficult problems, build reliable software, and effectively teach / guide to others to master those concepts. \nWhether developing robust software applications or mentoring aspiring technologists / developers, I focus on practical solutions with measurable impact.\n\nI do strongly believe that technology should not only solve problems but should also create opportunities, and transform lives.\nTurning knowledge into skills, skills into opportunities, and ideas into impact, comes natural to me and sits at the heart of  my personal mission.",
+      "calloutTitle": "The Rapid Learning Differentiator",
+      "calloutText": "I Was selected by the Federal Ministry Of Youth and Sports Development as a Hardware programming Trainer for the Buildathon Holiday Camp in Anambra state, Nigeria  despite not having any previous knowledge or background in hardware programming aside basic python concepts.\n\nI taught myself Pico H microcontroller programing using python(micropython) programming language within 3 days to my being deployed as a Trainer. \n\nI effectively, professionally and practically impacted and delivered the needed skills to over 200 students from day 1.  \n\nThis portrays my agility  and ability to seamlessly adapt to unfamiliar tech stacks, and emerging engineering tools.",
+      "storyParagraph3": "Haven worked and volunteered with various government, private and not for profit organizations at various capacities as listed in the experience section of this site, I am currently a Software and AI native engineering Fellow at Learn2Earn NG, and a full-scholarship B.Sc. Computer Science student at IU International University of Applied Sciences (Germany).\n\nIf you're looking for someone of integrity that is passionate and has got the capacity and experience in developing people, solving problems, building technology solutions, and driving meaningful impact, Timothy Ododo is the right candidate that absolutely comes to mind and you  will be delighted that you sent me a message as much as i am always open to being of service to you.\n\nDo Feel free to send me a message by clicking the Get in Touch button below.",
+      "quickFactsTitle": "Quick Facts",
       "quickFacts": [
         {
           "label": "Role",
-          "value": "Technology Mentor & Advocate"
+          "value": "Technology Mentor & Advocate, Software & AI native Engineer, IT Support Specialist"
         },
         {
           "label": "Education",
-          "value": "B.Sc. Computer Science, IU Germany (Full Scholarship)"
+          "value": "(Full Scholarship) B.Sc. Computer Science, IU International University of Applied Sciences, Germany."
         },
         {
           "label": "Core Stack",
-          "value": "Go (Golang), Python,  PHP(Laravel),  JavaScript(NodeJs), Linux, AI"
-        },
-        {
-          "label": "Certifications",
-          "value": "Google IT Support Professional"
+          "value": "Python,  Go (Golang),  PHP(Laravel),  JavaScript(NodeJs), Linux, SQL, MongoDB, Artificial Intelligence."
         }
       ],
-      "quickFactsTitle": "Quick Facts",
-      "storyParagraph1": "I am a multidisciplinary technology professional with a passion for operating at the intersection of technical systems and human potential. My work spans backend engineering in Go and Python, enterprise IT support, cloud and DevOps operations, physical computing, and large-scale technical training.",
-      "storyParagraph2": "What sets my approach apart is the ability to learn technology rapidly, solve difficult diagnostic problems, build reliable software, and effectively teach those concepts to others. Whether developing robust software applications or mentoring aspiring technologists / developers, I focus on practical solutions with measurable impact.",
-      "storyParagraph3": "Currently, as a Learn2Earn NG Fellow & Ambassador, and a full-scholarship B.Sc. Computer Science student at IU International University of Applied Sciences (Germany), I focus on high-performance backend systems, ethical AI-assisted workflows and AI native engineering.",
-      "subheading": "IT Support Professional • Software Developer • Tech Mentor • Innovator • AI Native Engineer • Ambassador"
+      "connectCardTitle": "Let's Connect",
+      "connectCardText": "If you're looking for someone passionate about developing people, solving problems, building technology solutions, and driving meaningful impact, I will be delighted to hear from you. ",
+      "connectCardButtonText": "Get in Touch",
+      "progressionEyebrow": "Career Evolution",
+      "progressionTitle": "Multidisciplinary Growth Matrix",
+      "progressionSteps": [
+        {
+          "desc": "Constantly and rapidly learning and assimilating both current and emerging tech concepts, architectures, frameworks while following tech news and updates.",
+          "title": "Technology Learner"
+        },
+        {
+          "desc": "Enabling learners to acquire needed knowledge and skills by Demystifying and simplifying complex concepts and logic using real live examples/scenery that is familiar to the learner .",
+          "title": "Technology Educator"
+        },
+        {
+          "desc": "Sensitizing  and encouraging digital adoption and skill acquisition  in digitally under-served areas.",
+          "title": "Technology Advocate"
+        },
+        {
+          "desc": "driving communities towards achieving their vision and mission.",
+          "title": "Tech/Non-Tech Community Leader"
+        },
+        {
+          "desc": "Google-certified solution providing  expert in software, hardware, networking,  systems administration  and all tech users related challenges.",
+          "title": "IT Support Specialist"
+        },
+        {
+          "desc": "Innovating and Engineering resilient backends, web applications, distributed systems, and automated CI/CD pipelines while developing my expertise as an  AI native Engineer at a very fast pace.",
+          "title": "Software & AI native Engineer"
+        }
+      ]
     },
     "avatarUrl": "/static/images/carousel/carousel-photo-1.jpg",
-    "bio": "Multidisciplinary technology professional and mentor with demonstrated ability in software development, technical education, IT systems management, and community leadership. Experienced in training hundreds of young people in computing, software and hardware programming, organizing state-level hackathons, and developing performant applications with Go, Python, and modern programming, cloud and AI technologies.",
+    "bio": "Multidisciplinary technology professional and mentor with demonstrated ability in software development, technical education, IT systems management, and community leadership. Experienced in training hundreds of young people in computing, software and hardware programming, organizing state-level hackathons, and developing performant applications with  Python, Go and modern programming, cloud and AI technologies.",
     "capabilities": [
       {
         "color": "blue",
         "ctaLink": "/projects",
         "ctaText": "View Projects",
-        "description": "Building web, mobile and  IOT applications using modern programming languages and technologies.",
+        "description": "Building web, mobile and  IOT applications using modern programming languages and technologies while being able to in-cooperate AI into those applications/software.",
         "icon": "code",
         "id": "software-dev",
-        "title": "Software Development"
+        "title": "Software Development & AI Engineering"
       },
       {
         "color": "green",
@@ -85,7 +81,7 @@
         "color": "purple",
         "ctaLink": "/mentoring",
         "ctaText": "See Impact",
-        "description": "Teaching and mentoring young people in tech and digital skills.",
+        "description": "Counselling, Guiding,Teaching and mentoring young people in tech adoption and digital skills acquisition.",
         "icon": "users",
         "id": "mentoring",
         "title": "Mentoring & Training"
@@ -104,44 +100,44 @@
     "email": "timothyododo@gmail.com",
     "github": "https://github.com/darlingtim",
     "homeContent": {
+      "heroGreeting": "HELLO!!... I'm",
+      "heroCta1Text": "View My Work",
+      "heroCta1Link": "/projects",
+      "heroCta2Text": "Download CV",
+      "heroCta2Link": "/resume",
+      "heroCta3Text": "Certifications & Events",
+      "heroCta3Link": "/events",
       "connectHeading": "Connect with me",
+      "whatIDoTitle": "What I Do",
+      "whatIDoSubtitle": "I work at the intersection of technology, education, and impact.",
       "ctaSection": {
         "badge": "Collaboration & Career Interest.",
-        "description": "Whether you're looking for a digital technology mentor / ambassador, technical support professional, backend software developer or a result-oriented leader, Timothy Ododo,  is the right I'd be glad to connect.",
+        "description": "If you're looking for someone of integrity that is passionate and has got the capacity and experience in developing people, solving problems, building technology solutions, and driving meaningful impact, Timothy Ododo is the right candidate that absolutely comes to mind and you  will be delighted that you sent me a message as much as i am always open to being of service to you.",
         "primaryButtonLink": "/projects",
         "primaryButtonText": "View My Work",
         "secondaryButtonLink": "/contact",
         "secondaryButtonText": "Contact Me",
         "title": "Let's Solve Problems, Build Solutions and Develop Our World Together."
-      },
-      "heroCta1Link": "/projects",
-      "heroCta1Text": "View My Work",
-      "heroCta2Link": "/resume",
-      "heroCta2Text": "Download CV",
-      "heroCta3Link": "/events",
-      "heroCta3Text": "Certifications & Events",
-      "heroGreeting": "HELLO!!... I'm",
-      "whatIDoSubtitle": "I work at the intersection of technology, education, and impact.",
-      "whatIDoTitle": "What I Do"
+      }
     },
     "impactMetrics": [
       {
         "color": "blue",
-        "detail": "Young students and aspiring engineers mentored in software development, computational thinking, and hardware programming.",
+        "detail": "Students and aspiring engineers sensitized, counselled and mentored in software development, computational thinking, hardware programming and AI related learning pathways.",
         "icon": "users",
-        "label": "Learners Mentored",
-        "value": "4000+"
+        "label": "students & Aspiring engineers  reached.",
+        "value": "10,000+"
       },
       {
         "color": "green",
         "detail": "web applications",
         "icon": "code",
         "label": "Projects Completed",
-        "value": "5+"
+        "value": "10+"
       },
       {
         "color": "purple",
-        "detail": "Demonstrated track record in IT infrastructure, programming, tech education, and community / SDGs advocacy",
+        "detail": "Demonstrated track record in programming, tech education, Tech support, and community / SDGs advocacy",
         "icon": "calendar",
         "label": "Years of Experience",
         "value": "7+"
@@ -158,10 +154,10 @@
     "location": "Nigeria / Remote",
     "name": "Timothy Ododo",
     "phone": "+2348130480002",
-    "status": "Available for Software Engineering, Developers Mentorship, I.T Support, Ambassadorial, Leadership & Digital transformation roles",
+    "status": "Available for Developers Mentorship, Software Engineering, I.T Support, Ambassadorial, Leadership & Digital transformation roles.",
     "subtitle": "I work at the intersection of technology, education, and impact.",
     "tagline": "I build SDGs focused Digital solutions, support people in using technology effectively, and mentor young people to develop the skills they need to thrive in  our ever changing and vast digital world.",
-    "title": "IT Support Professional • Software Developer • Tech Mentor • Innovator • AI Native Engineer • Ambassador",
+    "title": "Tech Mentor & Advocate • Software Developer • AI Native Engineer • IT Support Professional • Innovator • SDG's Advocate",
     "twitter": "https://x.com/timothyododo"
   },
   "projects": [
@@ -260,24 +256,24 @@
   ],
   "experiences": [
     {
-      "id": "exp-1791114066646",
-      "role": "Anchor - Nigeria Youth Consultation On Climate Change",
-      "organization": "NIgeria Youth SDGs Network, United Nations, WMO",
-      "period": "2021",
-      "location": "Nigeria / Remote",
-      "type": "Leadership & Public Speaking",
-      "isFeatured": true,
-      "summary": "Engaged youths on key climate issues, opportunities and solutions in Nigeria",
+      "companyUrl": "",
+      "customFields": [],
       "highlights": [
         "Ensured smooth and seamless moderation of the panel discussions and the entire consultation."
       ],
+      "id": "exp-1791114066646",
+      "imageUrl": "/static/images/experience/Youth_consultation_on_climate_change_anchor-1791113948851664770.jpg",
+      "isFeatured": true,
+      "location": "Nigeria / Remote",
+      "organization": "NIgeria Youth SDGs Network, United Nations, WMO",
+      "period": "2021",
+      "role": "Anchor - Nigeria Youth Consultation On Climate Change",
+      "summary": "Engaged youths on key climate issues, opportunities and solutions in Nigeria",
       "technologies": [
         "Zoom",
         "Slides"
       ],
-      "companyUrl": "",
-      "imageUrl": "/static/images/experience/Youth_consultation_on_climate_change_anchor-1791113948851664770.jpg",
-      "customFields": []
+      "type": "Leadership & Public Speaking"
     },
     {
       "highlights": [
@@ -500,13 +496,13 @@
   },
   "certifications": [
     {
-      "id": "google-it-support",
-      "name": "Google IT Support Professional Certificate",
-      "issuer": "Google",
-      "year": "2024",
-      "track": "Technical",
       "credentialUrl": "https://coursera.org/verify/professional-cert/5WJKJM4CKAHC",
+      "customFields": [],
       "description": "Comprehensive 5-course professional program covering hardware, networking, operating systems, system administration, and IT security.",
+      "id": "google-it-support",
+      "imageUrl": "/static/images/certifications/IT_support_certificate-1791117160657978801.jpg",
+      "issuer": "Google",
+      "name": "Google IT Support Professional Certificate",
       "skillsCovered": [
         "Hardware Troubleshooting",
         "Linux/Windows Administration",
@@ -514,34 +510,34 @@
         "Security Best Practices",
         "Customer Service"
       ],
-      "imageUrl": "/static/images/certifications/IT_support_certificate-1791117160657978801.jpg",
-      "customFields": []
+      "track": "Technical",
+      "year": "2024"
     },
     {
-      "id": "azure-fundamentals",
-      "name": "Microsoft Azure Infrastructure Solution Certificate of Training",
-      "issuer": "Microsoft / Hashem Network Services LTD",
-      "year": "2018",
-      "track": "Technical",
       "credentialUrl": "",
+      "customFields": [],
       "description": "Cloud concepts, Azure architecture and services, management, security, and governance principles.",
+      "id": "azure-fundamentals",
+      "imageUrl": "/static/images/certifications/Microsoft_sponsored_Azure_training_cert-1791117430937874635.jpg",
+      "issuer": "Microsoft / Hashem Network Services LTD",
+      "name": "Microsoft Azure Infrastructure Solution Certificate of Training",
       "skillsCovered": [
         "Cloud Computing",
         "Virtual Machines",
         "Azure Storage",
         "Identity & Access"
       ],
-      "imageUrl": "/static/images/certifications/Microsoft_sponsored_Azure_training_cert-1791117430937874635.jpg",
-      "customFields": []
+      "track": "Technical",
+      "year": "2018"
     },
     {
-      "id": "sdg-fellowship",
-      "name": "Facebook BuildForSDGs Challenge Participation",
-      "issuer": "Facebook / Andela",
-      "year": "2020",
-      "track": "Technical",
       "credentialUrl": "",
+      "customFields": [],
       "description": "Formed a team, Identified SDGs challenges, brain stormed on solutions, and built a prototype.",
+      "id": "sdg-fellowship",
+      "imageUrl": "/static/images/certifications/BuildForSDGs_certificate_of_participation-1791117809943718348.jpg",
+      "issuer": "Facebook / Andela",
+      "name": "Facebook BuildForSDGs Challenge Participation",
       "skillsCovered": [
         "Project Management",
         "Git",
@@ -549,8 +545,8 @@
         "Computer Programming",
         "Collaboration"
       ],
-      "imageUrl": "/static/images/certifications/BuildForSDGs_certificate_of_participation-1791117809943718348.jpg",
-      "customFields": []
+      "track": "Technical",
+      "year": "2020"
     }
   ],
   "education": [
@@ -629,42 +625,42 @@
   ],
   "achievements": [
     {
-      "id": "ach-5",
-      "title": "3MTT Cohort 2 Captain (Certificate of Contribution)",
-      "issuer": "3MTT, Federal Ministry of Communications, Innovation & Digital Economy",
-      "year": "2024",
-      "track": "Hybrid",
       "category": "Recognition",
+      "customFields": [],
+      "date": "",
       "description": "Certificate of contribution as the elected Anambra State 3MTT Cohort 2 Captain: leading hundreds of co-fellows through the 3 Million Technical Training (3MTT)  program in various tracks under the leadership of the Anambra community Manager, Somto Akujurobi.",
       "icon": "users",
-      "date": "",
+      "id": "ach-5",
       "imageUrl": "/static/images/achievements/3MTT_certificate_of_recognition-1791118656890877771.jpg",
-      "customFields": []
+      "issuer": "3MTT, Federal Ministry of Communications, Innovation & Digital Economy",
+      "title": "3MTT Cohort 2 Captain (Certificate of Contribution)",
+      "track": "Hybrid",
+      "year": "2024"
     },
     {
-      "id": "ach-7",
-      "title": "Anambra Innovation Week Certificate of Appreciation and Commendation",
-      "issuer": "Solution Innovation District (SID)- Anambra state Government",
-      "year": "2024",
-      "track": "Hybrid",
       "category": "Award",
+      "customFields": [],
+      "date": "",
       "description": "Official appreciation, commendation and recognition for volunteering, operational excellence, diligence and commitment during planning and execution of the Anambra Innovation Week 2024.\n",
       "icon": "shield",
-      "date": "",
-      "customFields": []
+      "id": "ach-7",
+      "issuer": "Solution Innovation District (SID)- Anambra state Government",
+      "title": "Anambra Innovation Week Certificate of Appreciation and Commendation",
+      "track": "Hybrid",
+      "year": "2024"
     },
     {
-      "id": "ach-8",
-      "title": "Peace Builder",
-      "issuer": "Global Peace Foundation",
-      "year": "2021",
-      "track": "Non-Technical",
       "category": "Recognition",
+      "customFields": [],
+      "date": "",
       "description": "Honored for civic youth mobilization, peace dialogue facilitation, and youth leadership across community councils.",
       "icon": "award",
-      "date": "",
+      "id": "ach-8",
       "imageUrl": "/static/images/achievements/peace_builder_certificate_of_recognition-1791118002236222833.png",
-      "customFields": []
+      "issuer": "Global Peace Foundation",
+      "title": "Peace Builder",
+      "track": "Non-Technical",
+      "year": "2021"
     }
   ],
   "galleryItems": [
