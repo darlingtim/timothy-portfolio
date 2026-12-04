@@ -5,6 +5,8 @@ import crypto from 'crypto';
 import nodemailer from 'nodemailer';
 import { fileURLToPath } from 'url';
 import { createServer as createViteServer } from 'vite';
+import swaggerUi from 'swagger-ui-express';
+import openApiSpec from './openapi';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -478,6 +480,19 @@ async function startServer() {
   // JSON payload parser with high limit for image uploads
   app.use(express.json({ limit: '50mb' }));
   app.use(express.urlencoded({ extended: true, limit: '50mb' }));
+
+  const swaggerSetting = process.env.SWAGGER_ENABLED?.trim().toLowerCase();
+  if (swaggerSetting && !['true', 'false'].includes(swaggerSetting)) {
+    throw new Error('SWAGGER_ENABLED must be either "true" or "false".');
+  }
+  const swaggerEnabled = swaggerSetting === 'true' ||
+    (!swaggerSetting && process.env.NODE_ENV !== 'production');
+  if (swaggerEnabled) {
+    app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(openApiSpec));
+    app.get('/api-docs.json', (_req, res) => res.json(openApiSpec));
+  } else {
+    app.get(['/api-docs', '/api-docs/*', '/api-docs.json'], (_req, res) => res.sendStatus(404));
+  }
 
   // In-memory / server-side log storage (hydrated from disk if exists)
   let serverData = loadServerData() || {};
