@@ -179,6 +179,10 @@ To update projects, experience, skills, certifications, or biography without tou
 
 ## 🛡️ Endpoints Overview
 
+### Interactive API documentation
+
+When running outside production, open Swagger UI at `/api-docs` or retrieve the OpenAPI specification at `/api-docs.json`. Documentation is disabled by default in production; set `SWAGGER_ENABLED=true` to enable it, or `SWAGGER_ENABLED=false` to turn it off in development.
+
 | Method | Route | Description |
 | :--- | :--- | :--- |
 | `GET` | `/` | Home page (Hero, Impact Metrics, What I Bring, Featured Work) |
