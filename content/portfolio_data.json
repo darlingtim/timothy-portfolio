@@ -276,20 +276,21 @@
       "type": "Leadership & Public Speaking"
     },
     {
-      "id": "learn2earn",
-      "role": "Software & AI native Engineering Fellow",
-      "organization": "Learn2Earn NG",
-      "period": "February 2026 – Present",
-      "location": "Nigeria / Remote",
-      "type": "Fellowship",
-      "isFeatured": true,
-      "summary": "Selected for the competitive Learn2Earn NG Fellowship focusing on software engineering, backend development, AI-native workflows, and peer technology learning / project based advocacy.",
+      "companyUrl": "https://learn2earn.ng",
+      "customFields": [],
       "highlights": [
         "Advocating AI-assisted developer workflows and modern software engineering practices across peer cohorts.",
         "Leading collaborative problem-solving, code reviews, and structured debugging sessions with engineering peers.",
         "Serving as an active ambassador championing technological excellence and practical workforce readiness.",
         "Building high-performance backend services using Go Lang and Python, structured logging, and robust RESTful API architecture."
       ],
+      "id": "learn2earn",
+      "isFeatured": true,
+      "location": "Nigeria / Remote",
+      "organization": "Learn2Earn NG",
+      "period": "February 2026 – Present",
+      "role": "Software & AI native Engineering Fellow",
+      "summary": "Selected for the competitive Learn2Earn NG Fellowship focusing on software engineering, backend development, AI-native workflows, and peer technology learning / project based advocacy.",
       "technologies": [
         "Go (Golang)",
         "REST APIs",
@@ -303,18 +304,11 @@
         "Swagger",
         "CI/CD"
       ],
-      "companyUrl": "https://learn2earn.ng",
-      "customFields": []
+      "type": "Fellowship"
     },
     {
-      "id": "sid-tech-advocate",
-      "role": "Techies 4 Solution L.G.A Coordinator / Ambassador",
-      "organization": "Solution Innovation District (SID) — Anambra State Government",
-      "period": "2024 – 2025",
-      "location": "Anambra State, Nigeria",
-      "type": "Public Sector Innovation & Community",
-      "isFeatured": true,
-      "summary": "Represented and supported the ICT and Innovation arm of the Anambra State Government of Nigeria, driving regional digital awareness and transformation especially among students and young people.",
+      "companyUrl": "",
+      "customFields": [],
       "highlights": [
         "Supported 1,000+ participants and contestants through online registration, technical enquiries, and event-day operational assistance for Anambra Innovation Week 2024.",
         "Facilitated ICT quiz competitions and digital empowerment sessions, stimulating technical interest across youth demographics.",
@@ -325,6 +319,14 @@
         "To ensure young people and businesses embrace technology.",
         "To ensure that the agender \"Everything Technology, Technology Everywhere\"  of the Executive Governor of Anambra state is achieved down to the grass_root."
       ],
+      "id": "sid-tech-advocate",
+      "imageUrl": "/static/images/experience/tech_advocacy-1791066592963284548.jpg",
+      "isFeatured": true,
+      "location": "Anambra State, Nigeria",
+      "organization": "Solution Innovation District (SID) — Anambra State Government",
+      "period": "2024 – 2025",
+      "role": "Techies 4 Solution L.G.A Coordinator / Ambassador",
+      "summary": "Represented and supported the ICT and Innovation arm of the Anambra State Government of Nigeria, driving regional digital awareness and transformation especially among students and young people.",
       "technologies": [
         "Technical Support",
         "Event Systems",
@@ -334,9 +336,7 @@
         "Advocacy",
         "Career Counselling"
       ],
-      "companyUrl": "",
-      "imageUrl": "/static/images/experience/tech_advocacy-1791066592963284548.jpg",
-      "customFields": []
+      "type": "Public Sector Innovation & Community"
     },
     {
       "companyUrl": "",
@@ -362,14 +362,8 @@
       "type": "Engineering"
     },
     {
-      "id": "buildathon-trainer",
-      "role": "Buildathon Holiday Camp  Trainer — Hardware Programming",
-      "organization": "Federal Ministry of Communications, Innovation & Digital Economy",
-      "period": "August – September 2024",
-      "location": "Isuofia, Anambra State, Nigeria",
-      "type": "Technical Education & Hardware",
-      "isFeatured": true,
-      "summary": "Lead technical trainer for a multi-track computing boot camp which was organized for the technologically underserved area by the Federal Ministry of Communications, Innovation & Digital Economy and supported by Raspberry Pi and MTN.",
+      "companyUrl": "",
+      "customFields": [],
       "highlights": [
         "Trained 200+ secondary-school students in embedded systems, hardware programming, and creative computing.",
         "Mastered Raspberry Pi Pico / Pico H microcontroller architecture and MicroPython hardware programming within 3 days prior to camp launch to deliver the Senior Secondary curriculum.",
@@ -377,6 +371,13 @@
         "Guided students from zero hardware experience to building working sensor-actuator projects and automated prototypes.",
         "100% of my students completed the training with each one of them contributing their knowledge and technical skills in their respective group projects which helped to solidify and showcase their newly acquired skills."
       ],
+      "id": "buildathon-trainer",
+      "isFeatured": true,
+      "location": "Isuofia, Anambra State, Nigeria",
+      "organization": "Federal Ministry of Communications, Innovation & Digital Economy",
+      "period": "August – September 2024",
+      "role": "Buildathon Holiday Camp  Trainer — Hardware Programming",
+      "summary": "Lead technical trainer for a multi-track computing boot camp which was organized for the technologically underserved area by the Federal Ministry of Communications, Innovation & Digital Economy and supported by Raspberry Pi and MTN.",
       "technologies": [
         "Raspberry Pi Pico / Pico H",
         "Python / MicroPython",
@@ -385,8 +386,7 @@
         "STEM Pedagogy",
         "Thonny IDE"
       ],
-      "companyUrl": "",
-      "customFields": []
+      "type": "Technical Education & Hardware"
     },
     {
       "highlights": [
@@ -511,13 +511,13 @@
   },
   "certifications": [
     {
-      "id": "cert-1796553279757",
-      "name": "Professional Soft Skills Learning Pathway",
-      "issuer": "Linkedin",
-      "year": "2024",
-      "track": "Non-Technical",
       "credentialUrl": "https://www.linkedin.com/learning/certificates/47053b42e45330333baf7ad09e4b98a19aaa35d124b4767055fd066987653b96",
+      "customFields": [],
       "description": "",
+      "id": "cert-1796553279757",
+      "imageUrl": "/static/images/certifications/professionl_soft_skills_certificate-1796553268654934136.jpg",
+      "issuer": "Linkedin",
+      "name": "Professional Soft Skills Learning Pathway",
       "skillsCovered": [
         "Teamwork",
         "Emotional Intelligence",
@@ -525,24 +525,24 @@
         "Critical Thinking",
         "Soft Skills"
       ],
-      "imageUrl": "/static/images/certifications/professionl_soft_skills_certificate-1796553268654934136.jpg",
-      "customFields": []
+      "track": "Non-Technical",
+      "year": "2024"
     },
     {
-      "id": "cert-1796552648355",
-      "name": "Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot",
-      "issuer": "Microsoft",
-      "year": "2026",
-      "track": "Technical",
       "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/darlingtim/762A01410E338572?sharingId",
+      "customFields": [],
       "description": "To earn this Microsoft Applied Skills credential, the bearer have demonstrated the ability to Accelerate app development by using GitHub Copilot as follows:\nExplain code by using GitHub Copilot Chat\nDocument code by using GitHub Copilot tools\nDevelop features by using GitHub Copilot tools\nDevelop unit tests by using GitHub Copilot tools\nRefactor, debug, and improve code sections by using GitHub Copilot tools",
+      "id": "cert-1796552648355",
+      "imageUrl": "/static/images/certifications/microsoft_applied_skill_AI_assisted_development_using_github_copilot-1796551837854610727.png",
+      "issuer": "Microsoft",
+      "name": "Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot",
       "skillsCovered": [
         "Github Copilot",
         "Artificial Intelligence",
         "Software Development"
       ],
-      "imageUrl": "/static/images/certifications/microsoft_applied_skill_AI_assisted_development_using_github_copilot-1796551837854610727.png",
-      "customFields": []
+      "track": "Technical",
+      "year": "2026"
     },
     {
       "credentialUrl": "https://coursera.org/verify/professional-cert/5WJKJM4CKAHC",
@@ -674,17 +674,17 @@
   ],
   "achievements": [
     {
-      "id": "ach-1796553745503",
-      "title": "Microsoft Pro Badge: GitHub Copilot - Proficient",
-      "issuer": "Microsoft",
-      "year": "2026",
-      "track": "Technical",
       "category": "Recognition",
+      "customFields": [],
+      "date": "2026-12-06",
       "description": "GitHub Copilot Pro Badge\n\nTimothy Builds, revises, and reviews repository content with GitHub Copilot using relevant context and tools for the web, IDE, CLI, Desktop App, or mobile interface.",
       "icon": "award",
-      "date": "2026-12-06",
+      "id": "ach-1796553745503",
       "imageUrl": "/static/images/achievements/github_copilot_pro_badge-1796553718055029781.jpg",
-      "customFields": []
+      "issuer": "Microsoft",
+      "title": "Microsoft Pro Badge: GitHub Copilot - Proficient",
+      "track": "Technical",
+      "year": "2026"
     },
     {
       "category": "Recognition",
@@ -725,110 +725,7 @@
       "year": "2021"
     }
   ],
-  "galleryItems": [
-    {
-      "category": "Carousel",
-      "date": "2024-08-20",
-      "description": "Hands-on coding session introducing young learners to Python syntax, loops, and problem solving.",
-      "id": "gal-1",
-      "imageUrl": "",
-      "location": "Awka, Anambra State",
-      "sourceCategory": "carousel",
-      "tags": [
-        "Python",
-        "Education",
-        "Coding",
-        "Mentoring",
-        "Carousel",
-        "Events"
-      ],
-      "title": "Teaching Python Basics"
-    },
-    {
-      "category": "Community",
-      "date": "2024-11-15",
-      "description": "Engaging grassroots youth on technology careers, digital literacy, and government skilling opportunities.",
-      "id": "gal-2",
-      "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80",
-      "location": "Anambra State",
-      "tags": [
-        "Advocacy",
-        "Youth",
-        "Digital Skills"
-      ],
-      "title": "Community Outreach Program"
-    },
-    {
-      "category": "Certificate",
-      "date": "2024-06-10",
-      "description": "Official Google IT Support Professional Certification credential verification.",
-      "id": "gal-3",
-      "imageUrl": "https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=800&q=80",
-      "location": "Online / Coursera",
-      "tags": [
-        "Google",
-        "Certification",
-        "IT Support"
-      ],
-      "title": "Certificate - Google IT Support"
-    },
-    {
-      "category": "Workshop",
-      "date": "2024-09-02",
-      "description": "Demonstrating MicroPython PWM LED dimmers and ultrasonic distance triggers on breadboards.",
-      "id": "gal-5",
-      "imageUrl": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80",
-      "location": "Mbaukwu ICT Centre",
-      "tags": [
-        "MicroPython",
-        "Hardware",
-        "Pico"
-      ],
-      "title": "Raspberry Pi Workshop"
-    },
-    {
-      "category": "Community",
-      "date": "2024-11-28",
-      "description": "Supporting participants and managing live competition stages at Anambra Innovation Week 2024.",
-      "id": "gal-6",
-      "imageUrl": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
-      "location": "International Convention Centre, Awka",
-      "tags": [
-        "SID",
-        "Innovation",
-        "Techies4Solution"
-      ],
-      "title": "Innovation Week Event"
-    },
-    {
-      "category": "Workshop",
-      "date": "2026-02-18",
-      "description": "Collaborative Go architecture session and API debugging with fellow engineering peers.",
-      "id": "gal-7",
-      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
-      "location": "Remote / Hybrid",
-      "tags": [
-        "Go",
-        "PeerReview",
-        "Learn2Earn"
-      ],
-      "title": "Learn2Earn Peer Code Review"
-    },
-    {
-      "category": "Certificate",
-      "date": "2025-03-14",
-      "description": "Cloud fundamentals and architecture certification on Microsoft Azure.",
-      "id": "gal-8",
-      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
-      "location": "Microsoft Learn",
-      "tags": [
-        "Cloud",
-        "Azure",
-        "DevOps"
-      ],
-      "title": "Certificate - Microsoft Azure Cloud"
-    }
-  ],
+  "galleryItems": [],
   "siteSettings": {
     "allowMessages": true,
     "contactEmail": "timothyododo@gmail.com",
