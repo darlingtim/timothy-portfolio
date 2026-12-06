@@ -1,34 +1,14 @@
 {
   "profile": {
     "aboutContent": {
+      "calloutText": "I Was selected by the Federal Ministry Of Youth and Sports Development as a Hardware programming Trainer for the Buildathon Holiday Camp in Anambra state, Nigeria  despite not having any previous knowledge or background in hardware programming aside basic python concepts.\n\nI taught myself Pico H microcontroller programing using python(micropython) programming language within 3 days to my being deployed as a Trainer. \n\nI effectively, professionally and practically impacted and delivered the needed skills to over 200 students from day 1.  \n\nThis portrays my agility  and ability to seamlessly adapt to unfamiliar tech stacks, and emerging engineering tools.",
+      "calloutTitle": "The Rapid Learning Differentiator",
+      "connectCardButtonText": "Get in Touch",
+      "connectCardText": "If you're looking for someone passionate about developing people, solving problems, building technology solutions, and driving meaningful impact, I will be delighted to hear from you. ",
+      "connectCardTitle": "Let's Connect",
       "eyebrow": "Biography & Philosophy",
       "heading": "About Timothy Ododo",
-      "subheading": "Tech Mentor • Software Developer • AI Native Engineer • IT Support Professional • Innovator • SDG's Advocate",
-      "storyParagraph1": "I am a seasoned Mentor, Advocate, and Tech Professional that is committed and passionate about empowering people through technology, digital skills development, and innovation.\n\nMy experience spans technology mentorship, advocacy, software development(backend), AI-native engineering, IT support, and community leadership. \nI have championed technology education and advocacy across 30+ youth organizations and 15+ schools, reaching over 10,000 students respectively.",
-      "storyParagraph2": "What sets my approach apart is the ability to learn technology rapidly, solve difficult problems, build reliable software, and effectively teach / guide to others to master those concepts. \nWhether developing robust software applications or mentoring aspiring technologists / developers, I focus on practical solutions with measurable impact.\n\nI do strongly believe that technology should not only solve problems but should also create opportunities, and transform lives.\nTurning knowledge into skills, skills into opportunities, and ideas into impact, comes natural to me and sits at the heart of  my personal mission.",
-      "calloutTitle": "The Rapid Learning Differentiator",
-      "calloutText": "I Was selected by the Federal Ministry Of Youth and Sports Development as a Hardware programming Trainer for the Buildathon Holiday Camp in Anambra state, Nigeria  despite not having any previous knowledge or background in hardware programming aside basic python concepts.\n\nI taught myself Pico H microcontroller programing using python(micropython) programming language within 3 days to my being deployed as a Trainer. \n\nI effectively, professionally and practically impacted and delivered the needed skills to over 200 students from day 1.  \n\nThis portrays my agility  and ability to seamlessly adapt to unfamiliar tech stacks, and emerging engineering tools.",
-      "storyParagraph3": "Haven worked and volunteered with various government, private and not for profit organizations at various capacities as listed in the experience section of this site, I am currently a Software and AI native engineering Fellow at Learn2Earn NG, and a full-scholarship B.Sc. Computer Science student at IU International University of Applied Sciences (Germany).\n\nIf you're looking for someone of integrity that is passionate and has got the capacity and experience in developing people, solving problems, building technology solutions, and driving meaningful impact, Timothy Ododo is the right candidate that absolutely comes to mind and you  will be delighted that you sent me a message as much as i am always open to being of service to you.\n\nDo Feel free to send me a message by clicking the Get in Touch button below.",
-      "quickFactsTitle": "Quick Facts",
-      "quickFacts": [
-        {
-          "label": "Role",
-          "value": "Technology Mentor & Advocate, Software & AI native Engineer, IT Support Specialist"
-        },
-        {
-          "label": "Education",
-          "value": "(Full Scholarship) B.Sc. Computer Science, IU International University of Applied Sciences, Germany."
-        },
-        {
-          "label": "Core Stack",
-          "value": "Python,  Go (Golang),  PHP(Laravel),  JavaScript(NodeJs), Linux, SQL, MongoDB, Artificial Intelligence."
-        }
-      ],
-      "connectCardTitle": "Let's Connect",
-      "connectCardText": "If you're looking for someone passionate about developing people, solving problems, building technology solutions, and driving meaningful impact, I will be delighted to hear from you. ",
-      "connectCardButtonText": "Get in Touch",
       "progressionEyebrow": "Career Evolution",
-      "progressionTitle": "Multidisciplinary Growth Matrix",
       "progressionSteps": [
         {
           "desc": "Constantly and rapidly learning and assimilating both current and emerging tech concepts, architectures, frameworks while following tech news and updates.",
@@ -54,7 +34,27 @@
           "desc": "Innovating and Engineering resilient backends, web applications, distributed systems, and automated CI/CD pipelines while developing my expertise as an  AI native Engineer at a very fast pace.",
           "title": "Software & AI native Engineer"
         }
-      ]
+      ],
+      "progressionTitle": "Multidisciplinary Growth Matrix",
+      "quickFacts": [
+        {
+          "label": "Role",
+          "value": "Technology Mentor & Advocate, Software & AI native Engineer, IT Support Specialist"
+        },
+        {
+          "label": "Education",
+          "value": "(Full Scholarship) B.Sc. Computer Science, IU International University of Applied Sciences, Germany."
+        },
+        {
+          "label": "Core Stack",
+          "value": "Python,  Go (Golang),  PHP(Laravel),  JavaScript(NodeJs), Linux, SQL, MongoDB, Artificial Intelligence."
+        }
+      ],
+      "quickFactsTitle": "Quick Facts",
+      "storyParagraph1": "I am a seasoned Mentor, Advocate, and Tech Professional that is committed and passionate about empowering people through technology, digital skills development, and innovation.\n\nMy experience spans technology mentorship, advocacy, software development(backend), AI-native engineering, IT support, and community leadership. \nI have championed technology education and advocacy across 30+ youth organizations and 15+ schools, reaching over 10,000 students respectively.",
+      "storyParagraph2": "What sets my approach apart is the ability to learn technology rapidly, solve difficult problems, build reliable software, and effectively teach / guide to others to master those concepts. \nWhether developing robust software applications or mentoring aspiring technologists / developers, I focus on practical solutions with measurable impact.\n\nI do strongly believe that technology should not only solve problems but should also create opportunities, and transform lives.\nTurning knowledge into skills, skills into opportunities, and ideas into impact, comes natural to me and sits at the heart of  my personal mission.",
+      "storyParagraph3": "Haven worked and volunteered with various government, private and not for profit organizations at various capacities as listed in the experience section of this site, I am currently a Software and AI native engineering Fellow at Learn2Earn NG, and a full-scholarship B.Sc. Computer Science student at IU International University of Applied Sciences (Germany).\n\nIf you're looking for someone of integrity that is passionate and has got the capacity and experience in developing people, solving problems, building technology solutions, and driving meaningful impact, Timothy Ododo is the right candidate that absolutely comes to mind and you  will be delighted that you sent me a message as much as i am always open to being of service to you.\n\nDo Feel free to send me a message by clicking the Get in Touch button below.",
+      "subheading": "Tech Mentor • Software Developer • AI Native Engineer • IT Support Professional • Innovator • SDG's Advocate"
     },
     "avatarUrl": "/static/images/carousel/carousel-photo-1.jpg",
     "bio": "Multidisciplinary technology professional and mentor with demonstrated ability in software development, technical education, IT systems management, and community leadership. Experienced in training hundreds of young people in computing, software and hardware programming, organizing state-level hackathons, and developing performant applications with  Python, Go and modern programming, cloud and AI technologies.",
@@ -100,16 +100,7 @@
     "email": "timothyododo@gmail.com",
     "github": "https://github.com/darlingtim",
     "homeContent": {
-      "heroGreeting": "HELLO!!... I'm",
-      "heroCta1Text": "View My Work",
-      "heroCta1Link": "/projects",
-      "heroCta2Text": "Download CV",
-      "heroCta2Link": "/resume",
-      "heroCta3Text": "Certifications & Events",
-      "heroCta3Link": "/events",
       "connectHeading": "Connect with me",
-      "whatIDoTitle": "What I Do",
-      "whatIDoSubtitle": "I work at the intersection of technology, education, and impact.",
       "ctaSection": {
         "badge": "Collaboration & Career Interest.",
         "description": "If you're looking for someone of integrity that is passionate and has got the capacity and experience in developing people, solving problems, building technology solutions, and driving meaningful impact, Timothy Ododo is the right candidate that absolutely comes to mind and you  will be delighted that you sent me a message as much as i am always open to being of service to you.",
@@ -118,7 +109,16 @@
         "secondaryButtonLink": "/contact",
         "secondaryButtonText": "Contact Me",
         "title": "Let's Solve Problems, Build Solutions and Develop Our World Together."
-      }
+      },
+      "heroCta1Link": "/projects",
+      "heroCta1Text": "View My Work",
+      "heroCta2Link": "/resume",
+      "heroCta2Text": "Download CV",
+      "heroCta3Link": "/events",
+      "heroCta3Text": "Certifications & Events",
+      "heroGreeting": "HELLO!!... I'm",
+      "whatIDoSubtitle": "I work at the intersection of technology, education, and impact.",
+      "whatIDoTitle": "What I Do"
     },
     "impactMetrics": [
       {
@@ -276,54 +276,67 @@
       "type": "Leadership & Public Speaking"
     },
     {
-      "highlights": [
-        "Building high-performance backend services using Go, structured logging, and robust RESTful API architecture.",
-        "Advocating AI-assisted developer workflows and modern software engineering practices across peer cohorts.",
-        "Leading collaborative problem-solving, code reviews, and structured debugging sessions with engineering peers.",
-        "Serving as an active ambassador championing technological excellence and practical workforce readiness."
-      ],
       "id": "learn2earn",
-      "isFeatured": true,
-      "location": "Nigeria / Remote",
+      "role": "Software & AI native Engineering Fellow",
       "organization": "Learn2Earn NG",
       "period": "February 2026 – Present",
-      "role": "Fellow & Ambassador",
-      "summary": "Selected for the competitive Learn2Earn NG Fellowship focusing on software engineering, Go backend development, AI-native workflows, and peer technology advocacy.",
+      "location": "Nigeria / Remote",
+      "type": "Fellowship",
+      "isFeatured": true,
+      "summary": "Selected for the competitive Learn2Earn NG Fellowship focusing on software engineering, backend development, AI-native workflows, and peer technology learning / project based advocacy.",
+      "highlights": [
+        "Advocating AI-assisted developer workflows and modern software engineering practices across peer cohorts.",
+        "Leading collaborative problem-solving, code reviews, and structured debugging sessions with engineering peers.",
+        "Serving as an active ambassador championing technological excellence and practical workforce readiness.",
+        "Building high-performance backend services using Go Lang and Python, structured logging, and robust RESTful API architecture."
+      ],
       "technologies": [
         "Go (Golang)",
         "REST APIs",
         "Docker",
         "Git/GitHub",
         "AI-Native Development",
-        "DevOps"
+        "DevOps",
+        "Python",
+        "Mysql",
+        "Sqlite",
+        "Swagger",
+        "CI/CD"
       ],
-      "type": "Fellowship & Leadership"
+      "companyUrl": "https://learn2earn.ng",
+      "customFields": []
     },
     {
-      "companyUrl": "",
-      "customFields": [],
+      "id": "sid-tech-advocate",
+      "role": "Techies 4 Solution L.G.A Coordinator / Ambassador",
+      "organization": "Solution Innovation District (SID) — Anambra State Government",
+      "period": "2024 – 2025",
+      "location": "Anambra State, Nigeria",
+      "type": "Public Sector Innovation & Community",
+      "isFeatured": true,
+      "summary": "Represented and supported the ICT and Innovation arm of the Anambra State Government of Nigeria, driving regional digital awareness and transformation especially among students and young people.",
       "highlights": [
         "Supported 1,000+ participants and contestants through online registration, technical enquiries, and event-day operational assistance for Anambra Innovation Week 2024.",
         "Facilitated ICT quiz competitions and digital empowerment sessions, stimulating technical interest across youth demographics.",
         "Conducted technical troubleshooting for participant onboarding platforms and communication channels.",
-        "Engaged grassroots communities to promote government-backed digital skilling and innovation opportunities."
+        "Engaged grassroots communities to promote government-backed digital skilling and innovation opportunities.",
+        "To represent \"Solution Innovation District\" at Onitsha North, Anambra State.",
+        "To create awareness and implement all Her programs at the grass_root level.",
+        "To ensure young people and businesses embrace technology.",
+        "To ensure that the agender \"Everything Technology, Technology Everywhere\"  of the Executive Governor of Anambra state is achieved down to the grass_root."
       ],
-      "id": "sid-tech-advocate",
-      "imageUrl": "/static/images/experience/tech_advocacy-1791066592963284548.jpg",
-      "isFeatured": true,
-      "location": "Anambra State, Nigeria",
-      "organization": "Solution Innovation District (SID) — Anambra State Government",
-      "period": "2024 – Present",
-      "role": "Technology Advocate / Techies4Solution Ambassador",
-      "summary": "Represented and supported the ICT and Innovation arm of the Anambra State Government of Nigeria, driving regional digital awareness and transformation especially among students and young people.",
       "technologies": [
         "Technical Support",
         "Event Systems",
         "Community Coordination",
         "Digital Literacy",
-        "Public Speaking"
+        "Public Speaking",
+        "Advocacy",
+        "Career Counselling"
       ],
-      "type": "Public Sector Innovation & Community"
+      "companyUrl": "",
+      "imageUrl": "/static/images/experience/tech_advocacy-1791066592963284548.jpg",
+      "customFields": []
     },
     {
       "companyUrl": "",
@@ -349,29 +362,31 @@
       "type": "Engineering"
     },
     {
-      "companyUrl": "",
-      "customFields": [],
+      "id": "buildathon-trainer",
+      "role": "Buildathon Holiday Camp  Trainer — Hardware Programming",
+      "organization": "Federal Ministry of Communications, Innovation & Digital Economy",
+      "period": "August – September 2024",
+      "location": "Isuofia, Anambra State, Nigeria",
+      "type": "Technical Education & Hardware",
+      "isFeatured": true,
+      "summary": "Lead technical trainer for a multi-track computing boot camp which was organized for the technologically underserved area by the Federal Ministry of Communications, Innovation & Digital Economy and supported by Raspberry Pi and MTN.",
       "highlights": [
         "Trained 200+ secondary-school students in embedded systems, hardware programming, and creative computing.",
         "Mastered Raspberry Pi Pico / Pico H microcontroller architecture and MicroPython hardware programming within 3 days prior to camp launch to deliver the Senior Secondary curriculum.",
         "Instructed Junior Secondary track in Scratch computational thinking, event-driven animation, and logic constructs.",
-        "Guided students from zero hardware experience to building working sensor-actuator projects and automated prototypes."
+        "Guided students from zero hardware experience to building working sensor-actuator projects and automated prototypes.",
+        "100% of my students completed the training with each one of them contributing their knowledge and technical skills in their respective group projects which helped to solidify and showcase their newly acquired skills."
       ],
-      "id": "buildathon-trainer",
-      "isFeatured": true,
-      "location": "Anambra State, Nigeria",
-      "organization": "Buildathon Holiday Camp",
-      "period": "August – September 2024",
-      "role": "Technology Trainer — Hardware Programming & Creative Computing",
-      "summary": "Lead technical trainer for a multi-track computing boot camp supported by Raspberry Pi and MTN in collaboration with government educational initiatives.",
       "technologies": [
         "Raspberry Pi Pico / Pico H",
         "Python / MicroPython",
         "Scratch",
         "Physical Computing",
-        "STEM Pedagogy"
+        "STEM Pedagogy",
+        "Thonny IDE"
       ],
-      "type": "Technical Education & Hardware"
+      "companyUrl": "",
+      "customFields": []
     },
     {
       "highlights": [
@@ -495,6 +510,40 @@
     ]
   },
   "certifications": [
+    {
+      "id": "cert-1796553279757",
+      "name": "Professional Soft Skills Learning Pathway",
+      "issuer": "Linkedin",
+      "year": "2024",
+      "track": "Non-Technical",
+      "credentialUrl": "https://www.linkedin.com/learning/certificates/47053b42e45330333baf7ad09e4b98a19aaa35d124b4767055fd066987653b96",
+      "description": "",
+      "skillsCovered": [
+        "Teamwork",
+        "Emotional Intelligence",
+        "Resiliency",
+        "Critical Thinking",
+        "Soft Skills"
+      ],
+      "imageUrl": "/static/images/certifications/professionl_soft_skills_certificate-1796553268654934136.jpg",
+      "customFields": []
+    },
+    {
+      "id": "cert-1796552648355",
+      "name": "Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot",
+      "issuer": "Microsoft",
+      "year": "2026",
+      "track": "Technical",
+      "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/darlingtim/762A01410E338572?sharingId",
+      "description": "To earn this Microsoft Applied Skills credential, the bearer have demonstrated the ability to Accelerate app development by using GitHub Copilot as follows:\nExplain code by using GitHub Copilot Chat\nDocument code by using GitHub Copilot tools\nDevelop features by using GitHub Copilot tools\nDevelop unit tests by using GitHub Copilot tools\nRefactor, debug, and improve code sections by using GitHub Copilot tools",
+      "skillsCovered": [
+        "Github Copilot",
+        "Artificial Intelligence",
+        "Software Development"
+      ],
+      "imageUrl": "/static/images/certifications/microsoft_applied_skill_AI_assisted_development_using_github_copilot-1796551837854610727.png",
+      "customFields": []
+    },
     {
       "credentialUrl": "https://coursera.org/verify/professional-cert/5WJKJM4CKAHC",
       "customFields": [],
@@ -624,6 +673,19 @@
     }
   ],
   "achievements": [
+    {
+      "id": "ach-1796553745503",
+      "title": "Microsoft Pro Badge: GitHub Copilot - Proficient",
+      "issuer": "Microsoft",
+      "year": "2026",
+      "track": "Technical",
+      "category": "Recognition",
+      "description": "GitHub Copilot Pro Badge\n\nTimothy Builds, revises, and reviews repository content with GitHub Copilot using relevant context and tools for the web, IDE, CLI, Desktop App, or mobile interface.",
+      "icon": "award",
+      "date": "2026-12-06",
+      "imageUrl": "/static/images/achievements/github_copilot_pro_badge-1796553718055029781.jpg",
+      "customFields": []
+    },
     {
       "category": "Recognition",
       "customFields": [],
